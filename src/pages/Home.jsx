@@ -169,6 +169,13 @@ export default function Home() {
                 A fully responsive personal portfolio website I designed and
                 developed myself.
               </p>
+              <a
+              href="https://chirag-portfolio-ten-green.vercel.app/"
+              target="_blank"
+              className="inline-block mt-4 px-4 py-2 bg-blue-600 text-white rounded-lg"
+              >
+              live Link
+              </a>
             </article>
           </div>
         </div>
